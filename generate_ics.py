@@ -3,10 +3,11 @@
 import argparse
 import json
 import logging
-from datetime import date
+from datetime import timedelta
 from math import ceil
 from os import getenv
 from zlib import crc32
+from zoneinfo import ZoneInfo
 
 import requests
 from dateutil.parser import isoparse
@@ -28,6 +29,7 @@ MODES = ["dlr", "elizabeth-line", "overground", "tube"]
 STOP_TYPES = ["NaptanMetroStation", "NaptanRailStation", "TransportInterchange"]
 CALENDAR_OUTPUT_DIR = "docs/calendars"
 TFL_API_KEY = getenv("TFL_API_KEY", "")
+LONDON = ZoneInfo("Europe/London")
 
 SESSION = requests.Session()
 RETRY = Retry(total=5, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504])
@@ -104,11 +106,12 @@ def generate_ics(station_id, station_name):
 
     if len(planned_works) > 0:
         for work in planned_works:
+            # TfL dates are UTC; all-day DTEND is exclusive, hence +1 day
             event = Event(
                 uid=f"{station_id}-{work['fromDate']}-{work['toDate']}-{crc32(work['description'].encode())}",
                 summary=f"{work['type']}: {work['description']}",
-                start=isoparse(work["fromDate"]).date(),
-                end=isoparse(work["toDate"]).date(),
+                start=isoparse(work["fromDate"]).astimezone(LONDON).date(),
+                end=isoparse(work["toDate"]).astimezone(LONDON).date() + timedelta(days=1),
             )
             calendar.events.append(event)
 
