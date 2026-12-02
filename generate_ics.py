@@ -13,6 +13,8 @@ from dateutil.parser import isoparse
 from ical.calendar import Calendar
 from ical.calendar_stream import IcsCalendarStream
 from ical.event import Event
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
 
 from utils import listToCSV
 
@@ -26,6 +28,10 @@ MODES = ["dlr", "elizabeth-line", "overground", "tube"]
 STOP_TYPES = ["NaptanMetroStation", "NaptanRailStation", "TransportInterchange"]
 CALENDAR_OUTPUT_DIR = "docs/calendars"
 TFL_API_KEY = getenv("TFL_API_KEY", "")
+
+SESSION = requests.Session()
+RETRY = Retry(total=5, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504])
+SESSION.mount("https://", HTTPAdapter(max_retries=RETRY))
 
 
 def make_request(endpoint: str, params: dict = None) -> requests.Response:
@@ -44,7 +50,7 @@ def make_request(endpoint: str, params: dict = None) -> requests.Response:
     params["app_key"] = TFL_API_KEY
 
     logging.debug(f"Making request to {TFL_API_BASE}{endpoint} with params {params}")
-    response = requests.get(f"{TFL_API_BASE}{endpoint}", params=params)
+    response = SESSION.get(f"{TFL_API_BASE}{endpoint}", params=params, timeout=30)
     response.raise_for_status()
     return response
 
@@ -57,15 +63,14 @@ def get_stoppoints_by_mode(modes):
     Yields:
         dict: A dictionary containing the stop points for each page.
     """
-    session = requests.Session()
-    url = f"{TFL_API_BASE}/StopPoint/Mode/{modes}"
+    path = f"/StopPoint/Mode/{modes}"
 
-    first_page = session.get(url, params={"page": "1"}).json()
+    first_page = make_request(path, params={"page": "1"}).json()
     yield first_page
     num_pages = ceil(first_page["total"] / 1000)
 
     for page in range(2, num_pages + 1):
-        next_page = session.get(url, params={"page": page}).json()
+        next_page = make_request(path, params={"page": page}).json()
         yield next_page
 
 
