@@ -6,6 +6,7 @@ import logging
 from datetime import date
 from math import ceil
 from os import getenv
+from zlib import crc32
 
 import requests
 from dateutil.parser import isoparse
@@ -99,6 +100,7 @@ def generate_ics(station_id, station_name):
     if len(planned_works) > 0:
         for work in planned_works:
             event = Event(
+                uid=f"{station_id}-{work['fromDate']}-{work['toDate']}-{crc32(work['description'].encode())}",
                 summary=f"{work['type']}: {work['description']}",
                 start=isoparse(work["fromDate"]).date(),
                 end=isoparse(work["toDate"]).date(),
