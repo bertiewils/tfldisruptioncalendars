@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261205T134349Z
+UID:940GZZLUFBY-2026-12-05T14:15:00Z-2026-12-05T15:15:00Z-4089243868
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Interchange Message: Chelsea vs Liverpool at Stamford Bridge on 
+ Saturday 5 December\, 1230 start: Fulham Broadway station will be busier 
+ than normal before and after the match. A queuing system and special 
+ matchday entrance in Wansdown Place will be in operation once the match 
+ has finished.
+END:VEVENT
+END:VCALENDAR

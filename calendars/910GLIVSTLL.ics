@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261205T134431Z
+UID:910GLIVSTLL-2026-11-22T04:30:00Z-2027-02-21T01:29:00Z-3197762337
+DTSTART:20261122
+DTEND:20270222
+SUMMARY:Interchange Message: LIVERPOOL STREET NATIONAL RAIL STATION: From 
+ Sunday 22 November until mid-February the lift between the NR concourse 
+ and Tube ticket hall (for step-free access to the Elizabeth line and the 
+ eastbound Circle and Hammersmith & City lines) will be out of service for 
+ replacement work. For step-free access to enter Liverpool Street\, an 
+ alternative lift is available in the Broadgate shops which will take you 
+ to street level and step-free entry to the station is available via the 
+ Broadgate entrance
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T134431Z
+UID:910GLIVSTLL-2026-11-22T04:30:00Z-2027-02-21T01:29:00Z-3197762337
+DTSTART:20261122
+DTEND:20270222
+SUMMARY:Interchange Message: LIVERPOOL STREET NATIONAL RAIL STATION: From 
+ Sunday 22 November until mid-February the lift between the NR concourse 
+ and Tube ticket hall (for step-free access to the Elizabeth line and the 
+ eastbound Circle and Hammersmith & City lines) will be out of service for 
+ replacement work. For step-free access to enter Liverpool Street\, an 
+ alternative lift is available in the Broadgate shops which will take you 
+ to street level and step-free entry to the station is available via the 
+ Broadgate entrance
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T134431Z
+UID:910GLIVSTLL-2026-11-22T04:30:00Z-2027-02-21T01:29:00Z-3197762337
+DTSTART:20261122
+DTEND:20270222
+SUMMARY:Interchange Message: LIVERPOOL STREET NATIONAL RAIL STATION: From 
+ Sunday 22 November until mid-February the lift between the NR concourse 
+ and Tube ticket hall (for step-free access to the Elizabeth line and the 
+ eastbound Circle and Hammersmith & City lines) will be out of service for 
+ replacement work. For step-free access to enter Liverpool Street\, an 
+ alternative lift is available in the Broadgate shops which will take you 
+ to street level and step-free entry to the station is available via the 
+ Broadgate entrance
+END:VEVENT
+END:VCALENDAR

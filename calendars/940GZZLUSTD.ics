@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261205T134525Z
+UID:940GZZLUSTD-2026-12-05T21:30:00Z-2026-12-05T23:45:00Z-3515075195
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Information: MILDMAY LINE: Saturday 5 December\, the 2131 train 
+ from Richmond to Stratford and the 2259 train from Stratford to Richmond 
+ will terminate at Willesden Junction.
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261205T134525Z
+UID:940GZZLUSTD-2026-12-05T21:30:00Z-2026-12-05T23:45:00Z-3515075195
+DTSTART:20261205
+DTEND:20261206
+SUMMARY:Information: MILDMAY LINE: Saturday 5 December\, the 2131 train 
+ from Richmond to Stratford and the 2259 train from Stratford to Richmond 
+ will terminate at Willesden Junction.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261205T134526Z
+UID:HUBSYD-2026-12-05T04:30:00Z-2026-12-07T01:29:00Z-3989537538
+DTSTART:20261205
+DTEND:20261208
+SUMMARY:Information: WINDRUSH LINE: Saturday 5 and Sunday 6 December\, a 
+ reduced service operates between New Cross Gate and Crystal Palace / West 
+ Croydon.
+END:VEVENT
+END:VCALENDAR
