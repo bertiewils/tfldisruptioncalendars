@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261211T212516Z
+UID:910GUPRHLWY-2026-12-11T23:00:00Z-2026-12-11T23:40:00Z-3340196522
+DTSTART:20261211
+DTEND:20261212
+SUMMARY:Information: SUFFRAGETTE LINE: Monday 7\, Tuesday 8\, Wednesday 9\,
+  Thursday 10 and Friday 11 December\, the 2303 train from Barking 
+ Riverside to Gospel Oak will terminate at Upper Holloway at 2338
+END:VEVENT
+END:VCALENDAR

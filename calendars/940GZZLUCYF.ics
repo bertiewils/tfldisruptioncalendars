@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261211T212250Z
+UID:940GZZLUCYF-2026-12-01T12:15:00Z-2027-06-01T00:29:00Z-1949956566
+DTSTART:20261201
+DTEND:20270602
+SUMMARY:Interchange Message: CANARY WHARF UNDERGROUND STATION: Until spring
+  2027\, no step-free access to/from the Jubilee line. Step-free access 
+ remains available at the Docklands Light Railway and Elizabeth line 
+ stations.
+END:VEVENT
+END:VCALENDAR

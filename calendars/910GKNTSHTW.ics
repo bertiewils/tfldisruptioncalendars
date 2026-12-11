@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261211T212356Z
+UID:910GKNTSHTW-2026-12-11T21:55:00Z-2026-12-11T23:59:00Z-3955828700
+DTSTART:20261211
+DTEND:20261212
+SUMMARY:Information: MILDMAY LINE: Friday 11 December\, the 2159 train from
+  Stratford to Richmond will terminate at Camden Road at 2219. The 2318 
+ train from Richmond to Willesden Junction will not run
+END:VEVENT
+END:VCALENDAR
