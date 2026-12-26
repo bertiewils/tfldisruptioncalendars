@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261226T111603Z
+UID:940GZZLUEBY-2026-12-26T04:30:00Z-2026-12-27T01:29:00Z-3390394970
+DTSTART:20261226
+DTEND:20261228
+SUMMARY:Part Closure: CENTRAL LINE: Boxing Day\, 26 December\, no service 
+ between White City and Ealing Broadway / Northolt. Replacement bus 
+ services operate.
+END:VEVENT
+END:VCALENDAR

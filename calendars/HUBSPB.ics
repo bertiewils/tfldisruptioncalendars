@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261226T111733Z
+UID:HUBSPB-2026-12-26T04:30:00Z-2026-12-27T01:29:00Z-622406132
+DTSTART:20261226
+DTEND:20261228
+SUMMARY:Part Closure: MILDMAY LINE: Boxing Day\, 26 December\, no service 
+ between Willesden Junction and Richmond / Shepherds Bush. Please use local
+  London Buses services\, and DISTRICT LINE services between Gunnersbury\, 
+ Kew Gardens and Richmond.
+END:VEVENT
+END:VCALENDAR

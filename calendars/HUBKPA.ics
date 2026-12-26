@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261226T111648Z
+UID:HUBKPA-2026-12-26T04:30:00Z-2027-01-02T01:29:00Z-2080491090
+DTSTART:20261226
+DTEND:20270103
+SUMMARY:Part Closure: DISTRICT LINE: Boxing Day\, 26 December to New Years 
+ Day\, 1 January\, no service between Earls Court and Kensington (Olympia) 
+ due to our amended Christmas timetable.
+END:VEVENT
+END:VCALENDAR
