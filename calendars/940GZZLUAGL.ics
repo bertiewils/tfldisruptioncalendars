@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20270102T114422Z
+UID:940GZZLUAGL-2027-01-02T04:30:00Z-2027-01-02T23:59:00Z-3378370057
+DTSTART:20270102
+DTEND:20270103
+SUMMARY:Exit Only: ANGEL STATION: From Saturday 2 January\, Angel station 
+ will operate as 'exit only' on Saturdays\, Sundays and public holidays. 
+ The station will continue to operate normally between Monday and Friday\, 
+ and customers will be able to travel to Angel and exit at all times.
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T114422Z
+UID:940GZZLUAGL-2027-01-03T00:00:00Z-2027-01-03T23:59:00Z-3378370057
+DTSTART:20270103
+DTEND:20270104
+SUMMARY:Exit Only: ANGEL STATION: From Saturday 2 January\, Angel station 
+ will operate as 'exit only' on Saturdays\, Sundays and public holidays. 
+ The station will continue to operate normally between Monday and Friday\, 
+ and customers will be able to travel to Angel and exit at all times.
+END:VEVENT
+END:VCALENDAR

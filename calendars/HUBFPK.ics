@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20270102T114517Z
+UID:HUBFPK-2027-01-02T16:40:00Z-2027-01-02T18:10:00Z-2371307302
+DTSTART:20270102
+DTEND:20270103
+SUMMARY:Information: FINSBURY PARK STATION: Saturday 2 January\, between 
+ 1640 and 1810\, a queuing system will be in operation due to a football 
+ match at Emirates Stadium. Please allow extra time for your journey
+END:VEVENT
+END:VCALENDAR

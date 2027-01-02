@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20270102T114703Z
+UID:HUBSRA-2026-12-27T04:30:00Z-2027-01-04T01:29:00Z-3812053585
+DTSTART:20261227
+DTEND:20270105
+SUMMARY:Part Closure: ELIZABETH LINE: From Sunday 27 December until Sunday 
+ 3 January\, no service between Stratford and Romford. The limited services
+  to/from Liverpool Street National Rail station will also not operate - 
+ all Elizabeth line trains will run from the Elizabeth line station at 
+ Liverpool Street. There will also be no GREATER ANGLIA services between 
+ Liverpool Street and Shenfield. Replacement bus service C operates between
+  Stratford City Bus Station (for Stratford and Maryland) and Romford via 
+ Forest Gate (Romford Road)\, Manor Park (Romford Road)\, Ilford\, Seven 
+ Kings\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER 
+ ANGLIA also operate connecting non-stop replacement bus services between 
+ Newbury Park (for Central line) and Shenfield / Ingatestone.
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T114703Z
+UID:HUBSRA-2026-12-27T04:30:00Z-2027-01-04T01:29:00Z-3812053585
+DTSTART:20261227
+DTEND:20270105
+SUMMARY:Part Closure: ELIZABETH LINE: From Sunday 27 December until Sunday 
+ 3 January\, no service between Stratford and Romford. The limited services
+  to/from Liverpool Street National Rail station will also not operate - 
+ all Elizabeth line trains will run from the Elizabeth line station at 
+ Liverpool Street. There will also be no GREATER ANGLIA services between 
+ Liverpool Street and Shenfield. Replacement bus service C operates between
+  Stratford City Bus Station (for Stratford and Maryland) and Romford via 
+ Forest Gate (Romford Road)\, Manor Park (Romford Road)\, Ilford\, Seven 
+ Kings\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER 
+ ANGLIA also operate connecting non-stop replacement bus services between 
+ Newbury Park (for Central line) and Shenfield / Ingatestone.
+END:VEVENT
+END:VCALENDAR

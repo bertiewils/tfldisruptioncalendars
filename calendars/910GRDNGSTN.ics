@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20270102T114637Z
+UID:910GRDNGSTN-2026-12-31T04:30:00Z-2027-01-03T01:29:00Z-1383546806
+DTSTART:20261231
+DTEND:20270104
+SUMMARY:Part Closure: ELIZABETH LINE: Thursday 31 December\, New Years Day 
+ 1 January and Saturday 2 January\, no service between West Drayton and 
+ Reading. Use GWR services between Slough and Reading. There will also be 
+ no GWR services between Paddington and Slough / Greenford\, with some long
+  distance services diverted to/from Euston\, not serving Reading. 
+ Replacement buses operate.
+END:VEVENT
+END:VCALENDAR

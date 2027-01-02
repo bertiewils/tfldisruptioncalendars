@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+PRODID:-//github.com/allenporter/ical//11.1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20270102T114553Z
+UID:940GZZLUHWY-2027-01-02T13:45:00Z-2027-01-02T15:00:00Z-2237301261
+DTSTART:20270102
+DTEND:20270103
+SUMMARY:Exit Only: HOLLOWAY ROAD STATION: Saturday 2 January\, between 1345
+  and 1500\, eastbound trains do not stop at the station due to a football 
+ match at Emirates Stadium. The station will operate as exit only at these 
+ times.
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T114553Z
+UID:940GZZLUHWY-2027-01-02T16:40:00Z-2027-01-02T18:10:00Z-982102135
+DTSTART:20270102
+DTEND:20270103
+SUMMARY:Closure: HOLLOWAY ROAD STATION: Saturday 2 January\, between 1640 
+ and 1810 approximately\, the station is closed due to a football match at 
+ Emirates Stadium.
+END:VEVENT
+END:VCALENDAR
